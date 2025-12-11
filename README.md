@@ -16,17 +16,30 @@ En modern React-app som låter användare ladda upp Excel-filer (.xlsx), visa oc
 ## 📂 Projektstruktur
 
 src/
+
 ├─ components/
+
 │ ├─ UploadFile.tsx # Filuppladdning
+
 │ ├─ EditableTable.tsx # Redigerbar tabell
+
 │ └─ ExportPDFButton.tsx # PDF-exportknapp
+
+
 ├─ utils/
+
 │ ├─ parseExcel.ts # Parser för Excel-filer
+
 │ └─ exportPDF.ts # PDF-export
+
 ├─ types.ts # Typdefinitioner (RowData, CellValue)
+
 ├─ App.tsx
+
 ├─ main.tsx
+
 └─ index.css
+
 
 👥 Team
 
